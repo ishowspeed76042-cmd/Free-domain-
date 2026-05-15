@@ -1,0 +1,12 @@
+{
+  "name": "s-projects-ai-bot",
+  "version": "1.0.0",
+  "main": "tg_ai_bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node tg_ai_bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
